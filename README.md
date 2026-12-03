@@ -232,9 +232,7 @@ Agosto de 2026 · Conclusão prevista: **dezembro de 2029**
 
 <br>
 
-<a href="https://github.com/AnaPaulaLTTRAV">
-  <img src="https://img.shields.io/badge/%F0%9F%93%85_Ver_atividade_e_contribui%C3%A7%C3%B5es_no_GitHub-181A30?style=for-the-badge" alt="Ver atividade e contribuições no GitHub" />
-</a>
+**[📅 Ver calendário oficial de contribuições no GitHub](https://github.com/AnaPaulaLTTRAV)**
 
 </div>
 
