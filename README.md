@@ -13,7 +13,7 @@
   <a href="https://github.com/AnaPaulaLTTRAV?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Ver_reposit%C3%B3rios-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios no GitHub" /></a>
 </p>
 
-**São Paulo, SP — Brasil** · Ciência da Computação @ **FMU** · **Ago/2026–Dez/2029 (previsão)**
+**São Paulo, SP — Brasil** · Ciência da Computação @**FMU** · **Ago/2026–Dez/2029 (previsão)**
 
 <a href="#sobre">Sobre mim</a> · <a href="#destaques">Destaques</a> · <a href="#tecnologias">Tecnologias</a> · <a href="#projetos">Projetos</a> · <a href="#formacao">Formação</a> · <a href="#estatisticas">Estatísticas</a> · <a href="#contato">Contato</a>
 
