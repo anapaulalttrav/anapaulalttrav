@@ -219,22 +219,26 @@ Agosto de 2026 · Conclusão prevista: **dezembro de 2029**
 ## 📈 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AnaPaulaLTTRAV&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" alt="Estatísticas do GitHub de Ana Paula" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnaPaulaLTTRAV&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" alt="Linguagens dos repositórios públicos" />
-</div>
 
-<details>
-<summary><b>📊 Explorar gráfico de atividade</b></summary>
+<a href="https://github.com/AnaPaulaLTTRAV?tab=repositories">
+  <img src="./assets/github-overview.svg" alt="Estatísticas verificadas dos repositórios públicos de Ana Paula" width="100%" />
+</a>
 
 <br>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnaPaulaLTTRAV&theme=tokyo-night&hide_border=true" width="100%" alt="Gráfico de atividade do GitHub" />
+<a href="https://github.com/AnaPaulaLTTRAV?tab=repositories">
+  <img src="./assets/github-languages.svg" alt="Distribuição das linguagens principais nos repositórios públicos de Ana Paula" width="100%" />
+</a>
+
+<br>
+
+<a href="https://github.com/AnaPaulaLTTRAV">
+  <img src="https://img.shields.io/badge/%F0%9F%93%85_Ver_atividade_e_contribui%C3%A7%C3%B5es_no_GitHub-181A30?style=for-the-badge" alt="Ver atividade e contribuições no GitHub" />
+</a>
+
 </div>
 
-</details>
-
-<sub>Os gráficos usam serviços externos e podem ficar temporariamente indisponíveis. As linguagens refletem repositórios analisados, não proficiência.</sub>
+<sub>Os cards são imagens hospedadas neste próprio repositório, com dados públicos consultados em 03/12/2026. Para conferir o calendário de contribuições atualizado, acesse o perfil do GitHub acima.</sub>
 
 ---
 
