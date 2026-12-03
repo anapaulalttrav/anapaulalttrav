@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="420" viewBox="0 0 1440 420" role="img" aria-labelledby="title desc">
+<title id="title">Ana Paula Lopes Travassos | Backend, Data &amp; GenAI</title>
+<desc id="desc">Banner minimalista em tons escuros e roxo, com nome, especialidades e elementos gráficos de código, banco de dados e inteligência artificial.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#171026"/><stop offset=".5" stop-color="#0d1020"/><stop offset="1" stop-color="#18132b"/></linearGradient>
+  <linearGradient id="violet" x1="0" x2="1"><stop stop-color="#b799ff"/><stop offset="1" stop-color="#7c5ae5"/></linearGradient>
+  <linearGradient id="edge" x1="0" x2="1"><stop stop-color="#cdb8ff"/><stop offset=".7" stop-color="#a481f1"/><stop offset="1" stop-color="#594aab"/></linearGradient>
+  <radialGradient id="shine"><stop stop-color="#7e47cd" stop-opacity=".33"/><stop offset="1" stop-color="#7e47cd" stop-opacity="0"/></radialGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#a78bfa" opacity=".18"/></pattern>
+  <clipPath id="clip"><rect width="1440" height="420" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1440" height="420" fill="url(#bg)"/>
+<rect width="1440" height="420" fill="url(#dots)" opacity=".19"/>
+<ellipse cx="1278" cy="295" rx="445" ry="275" fill="url(#shine)"/>
+<ellipse cx="0" cy="20" rx="355" ry="260" fill="url(#shine)" opacity=".5"/>
+<path d="M0 416H1440" stroke="url(#violet)" stroke-width="3" opacity=".85"/>
+<!-- typography / hierarchy -->
+<path d="M78 91V312" stroke="url(#violet)" stroke-width="5" stroke-linecap="round"/>
+<text x="114" y="153" fill="#fff" font-size="66" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="800" letter-spacing="-1.8">Ana Paula</text>
+<text x="114" y="225" fill="#fff" font-size="66" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="800" letter-spacing="-1.8">Lopes Travassos</text>
+<text x="115" y="287" fill="#d4cde2" font-size="25" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="500">Backend Engineering</text>
+<circle cx="403" cy="279" r="5.5" fill="#b993ff"/>
+<text x="422" y="287" fill="#d4cde2" font-size="25" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="500">Data</text>
+<circle cx="500" cy="279" r="5.5" fill="#b993ff"/>
+<text x="519" y="287" fill="#d4cde2" font-size="25" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="500">GenAI / AI Engineering</text>
+<circle cx="123" cy="340" r="9" fill="none" stroke="#b799ff" stroke-width="2"/>
+<circle cx="123" cy="340" r="3" fill="#b799ff"/>
+<path d="M116 347L123 356L130 347" fill="none" stroke="#b799ff" stroke-width="2" stroke-linejoin="round"/>
+<text x="146" y="351" fill="#bcb9cf" font-size="20" font-family="Inter,Segoe UI,Arial,sans-serif">São Paulo, Brasil</text>
+<!-- gentle circuit wave -->
+<path d="M700 381C824 357 902 267 1031 295S1264 429 1440 287" stroke="#8b5bd9" stroke-opacity=".28" stroke-width="1.5" fill="none"/>
+<path d="M690 394C824 370 916 284 1045 314S1270 432 1440 312" stroke="#ab79f8" stroke-opacity=".2" stroke-width="1.5" fill="none"/>
+<path d="M760 399C890 359 946 302 1041 329S1250 406 1440 343" stroke="#7466d8" stroke-opacity=".24" stroke-width="1.5" fill="none"/>
+<!-- terminal -->
+<g transform="translate(887 117)">
+  <rect width="133" height="94" rx="12" fill="#17162b" stroke="#736099" stroke-width="1.4"/>
+  <path d="M0 26H133" stroke="#736099" stroke-opacity=".42"/>
+  <circle cx="17" cy="14" r="3.7" fill="#a383d4"/><circle cx="31" cy="14" r="3.7" fill="#a383d4" opacity=".7"/><circle cx="45" cy="14" r="3.7" fill="#a383d4" opacity=".4"/>
+  <path d="M22 46L39 61L22 76M51 76H79" stroke="#c0a2ff" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M1019 178H1056V221Q1056 232 1068 232H1093" fill="none" stroke="#906bcd" stroke-width="2"/>
+<circle cx="1093" cy="232" r="5" fill="#c0a2ff"/>
+<!-- layer cards -->
+<g transform="translate(1104 44)">
+  <path d="M0 76L145 9Q159 3 173 10L300 70Q319 80 303 93L174 161Q161 168 145 161L3 99Q-18 89 0 76Z" fill="#221c37" stroke="#7865ad" stroke-width="2"/>
+  <path d="M0 77L145 10Q159 3 173 10L300 70Q319 80 303 93L174 161Q161 168 145 161L3 99Q-18 89 0 77Z" fill="#44285d" opacity=".33"/>
+  <path d="M120 87L99 105L120 121M199 87L220 105L199 121M178 81L146 132" stroke="#cbb0ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M0 162L145 95Q159 89 173 96L300 156Q319 166 303 179L174 247Q161 254 145 247L3 185Q-18 175 0 162Z" transform="translate(0 44)" fill="#251d3b" stroke="#7865ad" stroke-width="2"/>
+  <g transform="translate(134 223)" stroke="#c9afff" fill="none" stroke-width="3"><ellipse cx="20" cy="0" rx="33" ry="13"/><path d="M-13 0V45C-13 63 53 63 53 45V0M-13 23C-13 41 53 41 53 23"/></g>
+  <path d="M0 238L145 171Q159 165 173 172L300 232Q319 242 303 255L174 323Q161 330 145 323L3 261Q-18 251 0 238Z" transform="translate(0 44)" fill="#241b3d" stroke="#7865ad" stroke-width="2" />
+  <g transform="translate(140 315)" stroke="#c3a4ff" stroke-width="3" fill="none"><circle cx="13" cy="0" r="11"/><circle cx="37" cy="4" r="11"/><circle cx="1" cy="20" r="10"/><circle cx="28" cy="26" r="11"/><circle cx="52" cy="24" r="9"/><path d="M13 0L37 4L28 26L52 24M1 20L28 26"/></g>
+</g>
+<circle cx="1374" cy="95" r="13" fill="#9f78f2" opacity=".2" filter="url(#glow)"/><circle cx="1374" cy="95" r="5" fill="#c6a7ff"/>
+<path d="M1374 100V185Q1374 199 1360 199H1338" fill="none" stroke="#966cd3" stroke-width="2"/>
+<circle cx="1338" cy="199" r="5" fill="#b995f8"/>
+</g>
+</svg>
