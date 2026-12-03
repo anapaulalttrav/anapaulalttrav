@@ -1,7 +1,7 @@
 <!-- GitHub Profile README • Ana Paula Lopes Travassos • github.com/AnaPaulaLTTRAV -->
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Ana Paula Lopes Travassos: Backend Engineering, Data e GenAI. Ilustração personalizada com cabelo cacheado e óculos dourados." />
+<img src="./assets/banner-v2.svg" width="100%" alt="Banner minimalista de Ana Paula Lopes Travassos com foco em Backend Engineering, Data e GenAI." />
 
 <br>
 
@@ -37,7 +37,6 @@ Na FMU, também atuo como **Embaixadora de Turma e Monitora Acadêmica** de Lóg
 
 | | Experiência e reconhecimento |
 |:--:|:--|
-| 🚀 | **Incoming Estagiária de GenAI / AI Engineer — iFood** |
 | 🏆 | **Top 15 Finalista — Maratona de IA da Globo (Academia LED)** |
 | 👩🏽‍🏫 | **Monitora Acadêmica — Lógica de Programação e Matemática Computacional / Estatística (FMU)** |
 | 🤝 | **Embaixadora de Turma — FMU** |
@@ -201,8 +200,6 @@ Automação residencial e coleta de informações em tempo real a partir de comp
 `Arduino` `C++` `Python`
 
 </details>
-
-<sub>Os projetos são descritos com base em seu escopo técnico. Links para código ou demonstrações serão adicionados quando os respectivos repositórios estiverem disponíveis.</sub>
 
 ---
 
