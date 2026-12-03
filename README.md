@@ -236,8 +236,6 @@ Agosto de 2026 · Conclusão prevista: **dezembro de 2029**
 
 </div>
 
-<sub>Os cards são imagens hospedadas neste próprio repositório, com dados públicos consultados em 03/12/2026. Para conferir o calendário de contribuições atualizado, acesse o perfil do GitHub acima.</sub>
-
 ---
 
 <a id="contato"></a>
